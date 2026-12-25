@@ -6,7 +6,7 @@
 \usepackage[T1]{fontenc}
 \usepackage[brazil]{babel}
 \usepackage{lipsum}
-\usepackage[left=0.4cm,top=0.4cm,right=0.4cm,bottom=0.4cm]{geometry}
+\usepackage[left=0.35cm,top=0.35cm,right=0.35cm,bottom=0cm]{geometry}
 \usepackage{subfiles}
 \usepackage{xcolor} % For custom link colors
 \usepackage[T1]{fontenc}
@@ -31,7 +31,7 @@
 
 % Resume list formatting - control all bullet spacing here
 \newenvironment{resumeitemize}
-  {\begin{itemize}[noitemsep, topsep=1pt, partopsep=0pt, parsep=2.5pt]}
+  {\begin{itemize}[noitemsep, topsep=1pt, partopsep=0pt, parsep=0pt]}
   {\end{itemize}}
 
 \hypersetup{
@@ -48,8 +48,6 @@
 \subfile{sections/header}
 \vspace{\intersectionskip}
 \subfile{sections/experience/main}
-\vspace{\intersectionskip}
-\subfile{sections/publications}
 \vspace{\intersectionskip}
 \subfile{sections/skills}
 \vspace{\intersectionskip}
